@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding:0;
+}
+.container{
+    height:100vh;
+    width:100%;
+    background-image:url("https://wallpaperaccess.com/full/1540001.jpg");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center ;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.screen{
+    height:75vh;
+    width:60%;
+    background-color:rgba(255, 255, 255, 0.184);
+    backdrop-filter:blur(4px);
+    border-radius:8px;
+    border:1.5px solid white;
+    display:flex;
+    flex-direction:horizontal;
+}
+.vertical-box{
+    height:100%;
+    width:30%;
+    background-color:rgba(255, 255, 255, 0.231);
+    border-radius:8px;
+    display:flex;
+    padding-left:60px;
+    flex-direction:column;
+    border:1.5px solid white;
+}
+#city-name{
+    margin-top:50px;
+    margin-bottom:30px;
+    color:white;
+}
+#city-name p{
+    font-size:20px;
+}
+#cloud{
+    display:flex;
+    color:white;
+    justify-content:space-evenly;
+    flex-direction:column;
+    margin-bottom:30px;
+} 
+#cloud i{
+    font-size:80px;
+    color:white;
+}
+#cloud span{
+    font-size:80px;
+}
+#temp{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-evenly;
+    color:white;
+}
+#logo{
+    display:flex;
+    font-size:22px;
+    margin-top:20px;
+    gap:10px;
+}
+#search{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin:50px;
+
+}
+#search-icon input{
+    display:flex;
+    align-items:center;
+    background:none;
+    outline:none;
+    border:none;
+    font-size:25px;
+}  
+#search-icon {
+    height:45px;
+    width:55%;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    border:1px solid rgpa(255,255,255,0.3); 
+    border-radius:30px;
+    font-size:25px;
+    display:flex;
+    align-items:center;  
+    padding:0 15px;
+}
+#search-icon i{
+    color:white;
+}
+#time{
+    font-size:25px;
+    color:white;
+}
+.horizontal{
+    display:flex;
+    flex-direction:column;
+    color:white;
+}
+#text{
+    margin-left:60px;
+    font-size:30px;
+}
+#dates{
+    display:flex;
+    align-items:center;
+    justify-content:space-evenly;
+    height:120px;
+    width:600px;;
+    border:1.5px solid white;
+    margin:40px;
+    margin-left:60px;
+    color:white;
+    border-radius:10px;
+}
+#first i{
+    font-size:50px;
+}
+#first p{
+    font-size:30px;
+    padding-left:15px;
+    padding-bottom:10px;
+}
+#days{
+    display:flex;
+    align-items:center;
+    justify-content:space-evenly;
+    height:120px;
+    width:600px;;
+    border:1.5px solid white;
+    margin:40px;
+    margin-left:60px;
+    color:white;
+    border-radius:10px;
+}
+#second p{
+    font-size:22px;
+    padding-left:15px;
+    padding-bottom:10px;
+}
+#second i{
+    font-size:50px;
+}
